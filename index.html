@@ -271,11 +271,17 @@
       }
 
       .benefit-card {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr);
+        align-items: center;
+        column-gap: 12px;
+        row-gap: 18px;
         min-height: 220px;
         border: 1px solid var(--line);
         border-radius: 12px;
         padding: 26px;
         background: var(--white);
+        text-align: left;
       }
 
       .benefit-icon {
@@ -283,7 +289,7 @@
         height: 44px;
         display: grid;
         place-items: center;
-        margin-bottom: 20px;
+        margin-bottom: 0;
         border-radius: 12px;
         background: var(--green-100);
         color: var(--green-800);
@@ -298,11 +304,19 @@
         font-size: 19px;
       }
 
+      .benefit-card h3 {
+        margin: 0;
+      }
+
       .benefit-card p,
       .process-step p {
         margin-bottom: 0;
         color: var(--muted);
         font-size: 15px;
+      }
+
+      .benefit-card p {
+        grid-column: 1 / -1;
       }
 
       .process {
